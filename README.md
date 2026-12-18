@@ -46,7 +46,7 @@ npm install
 npm run dev
 ```
 
-Open <http://127.0.0.1:5173>. The Axios client defaults to `http://127.0.0.1:8000`. To use another API origin, set `VITE_API_URL` before starting Vite. FastAPI CORS allows local Vite origins on ports 5173 and 5174; Vite may choose 5174 if 5173 is occupied.
+Open <http://127.0.0.1:5173>. The Axios client defaults to `http://127.0.0.1:8080`. To use another API origin, set `VITE_API_URL` before starting Vite. FastAPI CORS allows local Vite origins on ports 5173 and 5174; Vite may choose 5174 if 5173 is occupied.
 
 The dashboard uses the account and transaction API responses directly. Rupee input accepts up to two decimal places and converts to integer paise before sending the request.
 
