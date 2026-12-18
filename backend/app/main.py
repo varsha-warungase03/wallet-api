@@ -10,7 +10,7 @@ from pydantic import BaseModel, Field
 
 DB_PATH = Path(os.getenv("WALLET_DB_PATH", Path(__file__).resolve().parent.parent / "wallet.db"))
 LOCAL_CORS_ORIGINS = (
-    "http://localhost:5173",
+    "https://wallet-api-frontend.onrender.com",
     "http://127.0.0.1:5173",
     "http://localhost:5174",
     "http://127.0.0.1:5174",
