@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || 'http://127.0.0.1:8080', timeout: 10000 })
+const api = axios.create({ baseURL: import.meta.env.VITE_API_URL || 'https://wallet-api-backend-91e4.onrender.com', timeout: 10000 })
 
 export const walletApi = {
   createAccount: () => api.post('/accounts'),
